@@ -1,0 +1,7 @@
+{
+  "name": "Galvão Advogados - AI Advisor",
+  "description": "An AI-powered voice assistant for Galvão Advogados Associados, providing real-time legal solutions information using Gemini's Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
